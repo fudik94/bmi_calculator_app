@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35303.130
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "bmi_calculator_app", "bmi_calculator_app.csproj", "{542071AB-9D59-41F4-AA5E-3B5A0DBDD674}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{542071AB-9D59-41F4-AA5E-3B5A0DBDD674}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{542071AB-9D59-41F4-AA5E-3B5A0DBDD674}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{542071AB-9D59-41F4-AA5E-3B5A0DBDD674}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{542071AB-9D59-41F4-AA5E-3B5A0DBDD674}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {324ECD37-E9C2-4D64-9DDE-DB4669FD3B30}
+	EndGlobalSection
+EndGlobal
